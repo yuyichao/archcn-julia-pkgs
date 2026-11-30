@@ -1,3 +1,10 @@
+
+[[Issues."1.6.0"]]
+type = "missing_deps"
+
+    [[Issues."1.6.0".deps]]
+    name = "JLLWrappers"
+    uuid = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
 [Pkg]
 name = "Git"
 uuid = "d7ba0133-e1db-5d97-8f8c-041e4b3a1eb2"

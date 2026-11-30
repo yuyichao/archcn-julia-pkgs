@@ -1,11 +1,4 @@
 
-[[Issues."10164.0.1+0"]]
-dependency = []
-dependent = ["FFMPEG_jll [b22a6f82-2f65-5046-a5b2-351ab43fb4e5]"]
-latest = "10165.0.0+0"
-type = "not_on_latest"
-version = "10164.0.1+0"
-
 [JLL.products]
 executable = ["x264"]
 library = ["libx264"]
@@ -15,4 +8,4 @@ name = "x264_jll"
 uuid = "1270edf5-f2f9-52d2-97e9-ab00b5d0237a"
 
 [Status]
-version = "10164.0.1+0"
+version = "10165.0.0+0"

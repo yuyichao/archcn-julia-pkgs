@@ -1,4 +1,11 @@
 
+[[Issues."1.4.3"]]
+type = "missing_deps"
+
+    [[Issues."1.4.3".deps]]
+    name = "LazyJLLWrappers"
+    uuid = "21706172-204c-4d4f-5420-656854206f44"
+
 [JLL.products]
 [Pkg]
 is_jll = true
