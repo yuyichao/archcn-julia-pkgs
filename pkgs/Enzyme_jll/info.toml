@@ -2,7 +2,7 @@
 [[Issues."0.0.310+0"]]
 dependency = []
 dependent = ["Enzyme [7da242da-08ed-463a-9acd-ee780be4f1d9]"]
-latest = "0.0.311+0"
+latest = "0.0.312+0"
 type = "not_on_latest"
 version = "0.0.310+0"
 

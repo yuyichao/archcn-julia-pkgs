@@ -5,6 +5,54 @@ type = "missing_deps"
     [[Issues."0.16.12".weak_deps]]
     name = "tectonic_jll"
     uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+[[Issues."0.16.12"]]
+dependency = ["Ghostscript_jll [61579ee1-b43e-5ca0-a5da-69d92c66a64b]"]
+dependent = []
+latest = "0.16.18"
+type = "not_on_latest"
+version = "0.16.12"
+
+[[Issues."0.16.13"]]
+type = "missing_deps"
+
+    [[Issues."0.16.13".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+
+[[Issues."0.16.14"]]
+type = "missing_deps"
+
+    [[Issues."0.16.14".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+
+[[Issues."0.16.15"]]
+type = "missing_deps"
+
+    [[Issues."0.16.15".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+
+[[Issues."0.16.16"]]
+type = "missing_deps"
+
+    [[Issues."0.16.16".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+
+[[Issues."0.16.17"]]
+type = "missing_deps"
+
+    [[Issues."0.16.17".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+
+[[Issues."0.16.18"]]
+type = "missing_deps"
+
+    [[Issues."0.16.18".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
 [Pkg]
 name = "Latexify"
 uuid = "23fbe1c1-3f47-55db-b15f-69d7ec21a316"
