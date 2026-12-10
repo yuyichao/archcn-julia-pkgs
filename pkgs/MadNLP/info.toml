@@ -1,3 +1,16 @@
+
+[[Issues."0.12.0"]]
+type = "missing_deps"
+
+    [[Issues."0.12.0".deps]]
+    name = "HSL"
+    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
+    [[Issues."0.12.0".deps]]
+    name = "MadCore"
+    uuid = "a65213e2-99b2-4dc2-8349-7a266ca2b67f"
+    [[Issues."0.12.0".deps]]
+    name = "MadNLPCore"
+    uuid = "38486723-7c71-48b9-ad12-dc22a86097e8"
 [Pkg]
 name = "MadNLP"
 required = true

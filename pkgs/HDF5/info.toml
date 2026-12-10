@@ -1,3 +1,10 @@
+
+[[Issues."0.17.5"]]
+type = "missing_deps"
+
+    [[Issues."0.17.5".deps]]
+    name = "HDF5DocURLs"
+    uuid = "0e5da7e1-19d7-4335-8622-7e669b619c15"
 [Pkg]
 name = "HDF5"
 uuid = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
