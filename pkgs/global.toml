@@ -79,28 +79,10 @@ dep = "Arpack"
 depversion = "0.5"
 
 [[Overrides.DepsVersion]]
-pkg = "JLD"
-version = ">= 0.13"
-dep = "HDF5"
-depversion = ">= 0.16"
-
-[[Overrides.DepsVersion]]
-pkg = "YaoSubspaceArrayReg"
-version = ">= 0.1"
-dep = "StatsBase"
-depversion = ">= 0.33"
-
-[[Overrides.DepsVersion]]
 pkg = "YaoSubspaceArrayReg"
 version = ">= 0.1"
 dep = "YaoBlocks"
 depversion = "0.13, 0.14"
-
-[[Overrides.DepsVersion]]
-pkg = "BloqadeLattices"
-version = ">= 0.1"
-dep = "StatsBase"
-depversion = ">= 0.33"
 
 [[Overrides.DepsVersion]]
 pkg = "QuantumClifford"
@@ -119,18 +101,6 @@ pkg = "IntervalRootFinding"
 version = ">= 0.5.11"
 dep = "Polynomials"
 depversion = ">= 0.5"
-
-[[Overrides.DepsVersion]]
-pkg = "ImageBinarization"
-version = ">= 0.3.0"
-dep = "Polynomials"
-depversion = ">= 1"
-
-[[Overrides.DepsVersion]]
-pkg = "H5Zbzip2"
-version = ">= 0.1"
-dep = "CodecBzip2"
-depversion = ">= 0.7"
 
 [[Overrides.DepsVersion]]
 pkg = "Bloqade"
@@ -163,34 +133,10 @@ dep = "LuxurySparse"
 depversion = "0.7, 0.8"
 
 [[Overrides.DepsVersion]]
-pkg = "ImageMagick_jll"
-version = "6, 7"
-dep = "Libtiff_jll"
-depversion = "4"
-
-[[Overrides.DepsVersion]]
-pkg = "Antic_jll"
-version = ">=0.200"
-dep = "FLINT_jll"
-depversion = ">=200.900"
-
-[[Overrides.DepsVersion]]
-pkg = "Arb_jll"
-version = ">=0.200"
-dep = "FLINT_jll"
-depversion = ">=200.900"
-
-[[Overrides.DepsVersion]]
 pkg = "Bonito"
 version = "4, 5"
 dep = "Deno_jll"
 depversion = "1, 2"
-
-[[Overrides.DepsVersion]]
-pkg = "MicroMamba"
-version = "0.1"
-dep = "micromamba_jll"
-depversion = "1.4.7, 2"
 
 [[Overrides.DepsVersion]]
 pkg = "Arpack"
@@ -211,88 +157,16 @@ dep = "Clp_jll"
 depversion = "100.1700"
 
 [[Overrides.DepsVersion]]
-pkg = "Cbc_jll"
-version = "200.1000"
-dep = "CoinUtils_jll"
-depversion = "200.1100"
-
-[[Overrides.DepsVersion]]
-pkg = "Cbc_jll"
-version = "200.1000"
-dep = "Osi_jll"
-depversion = "0.10800"
-
-[[Overrides.DepsVersion]]
 pkg = "Cgl_jll"
 version = "0.6000"
 dep = "Clp_jll"
 depversion = "100.1700"
 
 [[Overrides.DepsVersion]]
-pkg = "Cgl_jll"
-version = "0.6000"
-dep = "CoinUtils_jll"
-depversion = "200.1100"
-
-[[Overrides.DepsVersion]]
-pkg = "Cgl_jll"
-version = "0.6000"
-dep = "Osi_jll"
-depversion = "0.10800"
-
-[[Overrides.DepsVersion]]
-pkg = "Clp_jll"
-version = "100.1700"
-dep = "CoinUtils_jll"
-depversion = "200.1100"
-
-[[Overrides.DepsVersion]]
 pkg = "Clp_jll"
 version = "100.1700"
 dep = "METIS_jll"
 depversion = "5.1.2"
-
-[[Overrides.DepsVersion]]
-pkg = "Clp_jll"
-version = "100.1700"
-dep = "MUMPS_seq_jll"
-depversion = "500.700"
-
-[[Overrides.DepsVersion]]
-pkg = "Clp_jll"
-version = "100.1700"
-dep = "Osi_jll"
-depversion = "0.10800"
-
-[[Overrides.DepsVersion]]
-pkg = "Osi_jll"
-version = "0.10800"
-dep = "CoinUtils_jll"
-depversion = "200.1100"
-
-[[Overrides.DepsVersion]]
-pkg = "Ipopt_jll"
-version = "300.1400"
-dep = "MUMPS_seq_jll"
-depversion = "500.800"
-
-[[Overrides.DepsVersion]]
-pkg = "Ipopt_jll"
-version = "300.1400"
-dep = "SPRAL_jll"
-depversion = ">=2025"
-
-[[Overrides.DepsVersion]]
-pkg = "Ipopt"
-version = "1"
-dep = "Ipopt_jll"
-depversion = ">=300.1400"
-
-[[Overrides.DepsVersion]]
-pkg = "Cairo_jll"
-version = "1.18"
-dep = "Pixman_jll"
-depversion = ">=0.44"
 
 [[Overrides.DepsVersion]]
 pkg = "Librsvg_jll"
@@ -305,42 +179,6 @@ pkg = "Gettext_jll"
 version = "0.21"
 dep = "XML2_jll"
 depversion = "2.9.14"
-
-[[Overrides.DepsVersion]]
-pkg = "XSLT_jll"
-version = "1.1"
-dep = "XML2_jll"
-depversion = "2.9.14"
-
-[[Overrides.DepsVersion]]
-pkg = "CDDLib"
-version = "0.10.1"
-dep = "cddlib_jll"
-depversion = "0.94"
-
-[[Overrides.DepsVersion]]
-pkg = "OpenCL"
-version = "0.10"
-dep = "OpenCL_jll"
-depversion = ">=2024"
-
-[[Overrides.DepsVersion]]
-pkg = "Manifolds"
-version = "0.10, 0.11"
-dep = "MatrixEquations"
-depversion = "2.4.4"
-
-[[Overrides.DepsVersion]]
-pkg = "DelayDiffEq"
-version = "^5.67.1"
-dep = "OrdinaryDiffEqCore"
-depversion = "2, 3"
-
-[[Overrides.DepsVersion]]
-pkg = "SymbolicAnalysis"
-version = "0.3"
-dep = "Manifolds"
-depversion = "0.9, 0.10, 0.11"
 
 [[Overrides.DepsVersion]]
 pkg = "Genqo"
@@ -370,30 +208,6 @@ depversion = "4.45 - 4"
 pkg = "aws_c_auth_jll"
 version = "1.0"
 dep = "aws_c_http_jll"
-depversion = "1.0 - 1.1"
-
-[[Overrides.DepsVersion]]
-pkg = "aws_c_http_jll"
-version = "1.0 - 1.1"
-dep = "aws_c_io_jll"
-depversion = "1.0 - 1.1"
-
-[[Overrides.DepsVersion]]
-pkg = "aws_c_io_jll"
-version = "1.0 - 1.1"
-dep = "aws_c_common_jll"
-depversion = "1.0 - 1.1"
-
-[[Overrides.DepsVersion]]
-pkg = "aws_c_io_jll"
-version = "1.0 - 1.1"
-dep = "aws_c_cal_jll"
-depversion = "1.0 - 1.1"
-
-[[Overrides.DepsVersion]]
-pkg = "aws_c_s3_jll"
-version = "1.0 - 1.3"
-dep = "aws_c_auth_jll"
 depversion = "1.0 - 1.1"
 
 [[Overrides.DepsVersion]]
