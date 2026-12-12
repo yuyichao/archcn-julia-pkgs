@@ -319,6 +319,9 @@ function todict(ctx::Context, info::MissingDepsInfo)
 end
 
 const JLLWrappers_UUID = Base.UUID("692b3bcd-3c85-4b1f-b108-f13ce0eb3210")
+const LazyJLLWrappers_UUID = Base.UUID("21706172-204c-4d4f-5420-656854206f44")
+# Wrapper generator packages used by JLLs, replaced by our own generated wrapper.
+is_jll_wrappers_pkg(uuid) = uuid == JLLWrappers_UUID || uuid == LazyJLLWrappers_UUID
 
 function get_compat_info(ctx::Context, pkgentry)
     pkginfo = registry_info(ctx.registry, pkgentry)
@@ -371,7 +374,7 @@ function check_missing_deps(ctx::Context, pkgentry, new_ver, is_jll,
         if uuid == Pkg.Registry.JULIA_UUID || haskey(stdlibs, string(uuid))
             continue
         end
-        if is_jll && uuid == JLLWrappers_UUID
+        if is_jll && is_jll_wrappers_pkg(uuid)
             continue
         end
         uuid in keys(ctx.packages_info) && continue
@@ -390,7 +393,7 @@ function check_missing_deps(ctx::Context, pkgentry, new_ver, is_jll,
         if uuid == Pkg.Registry.JULIA_UUID || haskey(stdlibs, string(uuid))
             continue
         end
-        if is_jll && uuid == JLLWrappers_UUID
+        if is_jll && is_jll_wrappers_pkg(uuid)
             continue
         end
         uuid in keys(ctx.packages_info) && continue
@@ -1020,7 +1023,7 @@ function resolve_all_dependencies(ctx::Context, uuids)
                     haskey(stdlibs, string(dep_uuid))
                     continue
                 end
-                if dep_uuid == JLLWrappers_UUID
+                if is_jll_wrappers_pkg(dep_uuid)
                     continue
                 end
                 if !(dep_uuid in deps)

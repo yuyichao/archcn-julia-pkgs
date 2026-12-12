@@ -61,8 +61,34 @@ function _collect_jll_products(products, expr::Expr)
     return products
 end
 
+# New style JLL (LazyJLLWrappers) with products described in JLL.toml
+function collect_jll_products_toml(repopath)
+    products = Dict{String,Dict{String,String}}()
+    info = TOML.parsefile(joinpath(repopath, "JLL.toml"))
+    for build in get(info, "builds", [])
+        m = match(r"^x86_64-(.*-|)linux-(.*-|)gnu", get(build, "platform", ""))
+        if m === nothing
+            continue
+        end
+        for product in get(build, "products", [])
+            type = product["type"]
+            name = product["name"]
+            path = basename(product["path"])
+            if type == "library"
+                path = replace(path, r"\.so.*"=>"")
+            end
+            get!(Dict{String,String}, products, type)[name] = path
+        end
+        return products
+    end
+    return products
+end
+
 function collect_jll_products(repopath)
     wrappersdir = joinpath(repopath, "src/wrappers")
+    if !isdir(wrappersdir) && isfile(joinpath(repopath, "JLL.toml"))
+        return collect_jll_products_toml(repopath)
+    end
     products = Dict{String,Dict{String,String}}()
     for file in readdir(wrappersdir)
         m = match(r"x86_64-(.*-|)linux-(.*-|)gnu.*\.jl", file)
