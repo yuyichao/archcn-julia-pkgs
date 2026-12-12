@@ -1323,6 +1323,7 @@ end
 
 function write_repo(ctx::Context, pkg_infos, repodir)
     new_packages = Set{String}()
+    stdlibs = get(Dict{String,Any}, ctx.global_info, "StdLibs")
     for (uuid, full_pkg_info) in pkg_infos
         name = full_pkg_info.name
         arch_pkg_name = "julia-git-$(lowercase(name))-src"
@@ -1331,6 +1332,11 @@ function write_repo(ctx::Context, pkg_infos, repodir)
         pkgbuild_path = joinpath(pkgdir, "PKGBUILD")
 
         pkg_exist = isfile(pkgbuild_path)
+        # Packages we were already tracking without their own arch package
+        # (e.g. sub-packages built as part of another package, or stdlibs)
+        # should only have their version updated.
+        tracked_only = !pkg_exist && (haskey(ctx._packages_info, uuid) ||
+                                      haskey(stdlibs, string(uuid)))
 
         arch_info = get!(Dict{String,Any}, ctx.packages_info, uuid)
         arch_info_pkg = get!(Dict{String,Any}, arch_info, "Pkg")
@@ -1344,7 +1350,9 @@ function write_repo(ctx::Context, pkg_infos, repodir)
         mkpath(pkginfo_path)
         verfile = joinpath(pkginfo_path, "version")
         write(verfile, "version: $(full_pkg_info.ver)@$(full_pkg_info.commit)\n")
-        if pkg_exist
+        if tracked_only
+            @info "Update version for $(name) [$(uuid)] @ $(full_pkg_info.ver) (no package of its own)"
+        elseif pkg_exist
             @info "Update PKGBUILD for $(name) [$(uuid)] @ $(full_pkg_info.ver)"
             write_additional_extra_info(ctx, arch_info, pkgdir, full_pkg_info.extra)
         else
