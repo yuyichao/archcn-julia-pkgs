@@ -42,6 +42,7 @@ else
         res = decompress_ver_range(pkginfo, pkginfo.compat)
         for (vr, deps) in pkginfo.deps
             for (ver, compat) in res
+                ver in vr || continue
                 for dep in deps
                     if !haskey(compat, dep)
                         compat[dep] = Pkg.Versions.VersionSpec("*")
