@@ -1,3 +1,10 @@
+
+[[Issues."0.5.9"]]
+dependency = []
+dependent = ["ExponentialUtilities [d4d017d3-3776-5f7e-afef-a10c40355c18]", "MonteCarloMeasurements [0987c9cc-fe09-11e8-30f0-b96dd679fdca]"]
+latest = "0.6.0"
+type = "not_on_latest"
+version = "0.5.9"
 [Pkg]
 name = "GenericSchur"
 uuid = "c145ed77-6b09-5dd9-b285-bf645a82121e"

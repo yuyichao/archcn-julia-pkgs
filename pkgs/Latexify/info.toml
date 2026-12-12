@@ -5,6 +5,19 @@ type = "missing_deps"
     [[Issues."0.16.18".weak_deps]]
     name = "tectonic_jll"
     uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
+[[Issues."0.16.18"]]
+dependency = []
+dependent = ["Plots [91a5bcdd-55d7-5caf-9e0b-520d859cae80]", "QuantumCumulants [35bcea6d-e19f-57db-af74-8011de6c7255]", "QuantumSymbolics [efa7fd63-0460-4890-beb7-be1bbdfbaeae]", "SecondQuantizedAlgebra [f7aa4685-e143-4cb6-a7f3-073579757907]", "SymPyCore [458b697b-88f0-4a86-b56b-78b75cfb3531]"]
+latest = "0.17.0"
+type = "not_on_latest"
+version = "0.16.18"
+
+[[Issues."0.17.0"]]
+type = "missing_deps"
+
+    [[Issues."0.17.0".weak_deps]]
+    name = "tectonic_jll"
+    uuid = "d7dd28d6-a5e6-559c-9131-7eb760cdacc5"
 [Pkg]
 name = "Latexify"
 uuid = "23fbe1c1-3f47-55db-b15f-69d7ec21a316"

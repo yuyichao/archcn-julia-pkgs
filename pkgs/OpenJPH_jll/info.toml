@@ -1,4 +1,21 @@
 
+[[Issues."0.32.0+0"]]
+dependency = []
+dependent = ["OpenEXR_jll [18a262bb-aa17-5467-a713-aee519bc75cb]"]
+latest = "0.33.0+0"
+type = "not_on_latest"
+version = "0.32.0+0"
+
+[[Issues."0.33.0+0"]]
+type = "missing_deps"
+
+    [[Issues."0.33.0+0".deps]]
+    name = "JLLWrappers"
+    uuid = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+[[Issues."0.33.0+0"]]
+artifacts = 1
+type = "extern"
+
 [JLL.products]
 executable = ["ojph_compress", "ojph_expand"]
 library = ["libopenjph"]

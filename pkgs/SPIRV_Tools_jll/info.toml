@@ -1,7 +1,7 @@
 
 [[Issues."2025.4.0+0"]]
 dependency = []
-dependent = ["OpenCL [08131aa3-fb12-5dee-8b74-c09406e224a2]"]
+dependent = ["KernelAbstractions [63c18a36-062a-441e-b654-da1e3ab1ce7c]", "OpenCL [08131aa3-fb12-5dee-8b74-c09406e224a2]"]
 latest = "2026.4.0+0"
 type = "not_on_latest"
 version = "2025.4.0+0"

@@ -1,7 +1,7 @@
 
 [[Issues."0.21.12"]]
 dependency = []
-dependent = ["MadNLP [2621e9c9-9eb4-46b1-8089-e8c72242dfb6]"]
+dependent = ["MadCore [a65213e2-99b2-4dc2-8349-7a266ca2b67f]", "MadNLP [2621e9c9-9eb4-46b1-8089-e8c72242dfb6]", "MadNLPCore [38486723-7c71-48b9-ad12-dc22a86097e8]"]
 latest = "0.22.0"
 type = "not_on_latest"
 version = "0.21.12"

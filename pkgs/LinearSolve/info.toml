@@ -21,9 +21,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."3.87.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."3.87.0".weak_deps]]
     name = "MUMPS"
     uuid = "55d2b088-9f4e-11e9-26c0-150b02ea6a46"
     [[Issues."3.87.0".weak_deps]]
@@ -91,9 +88,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."4.0.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."4.0.0".weak_deps]]
     name = "MUMPS"
     uuid = "55d2b088-9f4e-11e9-26c0-150b02ea6a46"
     [[Issues."4.0.0".weak_deps]]
@@ -154,9 +148,6 @@ type = "missing_deps"
     [[Issues."4.1.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."4.1.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."4.1.0".weak_deps]]
     name = "MUMPS"
     uuid = "55d2b088-9f4e-11e9-26c0-150b02ea6a46"
@@ -219,9 +210,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."4.2.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."4.2.0".weak_deps]]
     name = "MUMPS"
     uuid = "55d2b088-9f4e-11e9-26c0-150b02ea6a46"
     [[Issues."4.2.0".weak_deps]]
@@ -283,9 +271,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."4.2.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."4.2.1".weak_deps]]
     name = "MUMPS"
     uuid = "55d2b088-9f4e-11e9-26c0-150b02ea6a46"
     [[Issues."4.2.1".weak_deps]]
@@ -346,9 +331,6 @@ type = "missing_deps"
     [[Issues."4.3.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."4.3.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."4.3.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
@@ -414,9 +396,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.0.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.0.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
     [[Issues."5.0.0".weak_deps]]
@@ -480,9 +459,6 @@ type = "missing_deps"
     [[Issues."5.0.1".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.0.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.0.1".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
@@ -548,9 +524,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.1.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.1.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
     [[Issues."5.1.0".weak_deps]]
@@ -614,9 +587,6 @@ type = "missing_deps"
     [[Issues."5.10.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.10.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.10.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -684,9 +654,6 @@ type = "missing_deps"
     [[Issues."5.11.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.11.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.11.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -758,9 +725,6 @@ type = "missing_deps"
     [[Issues."5.12.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.12.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.12.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -839,9 +803,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.13.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.13.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.13.0".weak_deps]]
@@ -918,9 +879,6 @@ type = "missing_deps"
     [[Issues."5.13.1".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.13.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.13.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -1002,9 +960,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.13.2".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.13.2".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.13.2".weak_deps]]
@@ -1085,9 +1040,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.14.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.14.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.14.0".weak_deps]]
@@ -1167,9 +1119,6 @@ type = "missing_deps"
     [[Issues."5.14.1".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.14.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.14.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -1254,9 +1203,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.15.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.15.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.15.0".weak_deps]]
@@ -1340,9 +1286,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.15.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.15.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.15.1".weak_deps]]
@@ -1425,9 +1368,6 @@ type = "missing_deps"
     [[Issues."5.16.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.16.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.16.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -1515,9 +1455,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.17.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.17.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.17.0".weak_deps]]
@@ -1603,9 +1540,6 @@ type = "missing_deps"
     [[Issues."5.17.1".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.17.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.17.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -1693,9 +1627,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.17.2".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.17.2".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.17.2".weak_deps]]
@@ -1781,9 +1712,6 @@ type = "missing_deps"
     [[Issues."5.17.3".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.17.3".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.17.3".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -1871,9 +1799,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.17.4".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.17.4".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.17.4".weak_deps]]
@@ -1959,9 +1884,6 @@ type = "missing_deps"
     [[Issues."5.17.5".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.17.5".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.17.5".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -2049,9 +1971,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.17.6".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.17.6".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.17.6".weak_deps]]
@@ -2137,9 +2056,6 @@ type = "missing_deps"
     [[Issues."5.17.7".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.17.7".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.17.7".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -2227,9 +2143,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.18.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.18.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.18.0".weak_deps]]
@@ -2315,9 +2228,6 @@ type = "missing_deps"
     [[Issues."5.18.1".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.18.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.18.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -2405,9 +2315,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.18.2".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.18.2".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.18.2".weak_deps]]
@@ -2493,9 +2400,6 @@ type = "missing_deps"
     [[Issues."5.18.3".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.18.3".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.18.3".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -2586,9 +2490,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.19.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.19.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.19.0".weak_deps]]
@@ -2678,9 +2579,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.19.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.19.1".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.19.1".weak_deps]]
@@ -2754,9 +2652,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.2.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.2.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
     [[Issues."5.2.0".weak_deps]]
@@ -2820,9 +2715,6 @@ type = "missing_deps"
     [[Issues."5.3.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.3.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.3.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
@@ -2888,9 +2780,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.4.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.4.0".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
     [[Issues."5.4.0".weak_deps]]
@@ -2955,9 +2844,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.4.1".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.4.1".weak_deps]]
     name = "JacobiDavidson"
     uuid = "11c68b98-9c9b-11e8-267b-bbb95576cead"
     [[Issues."5.4.1".weak_deps]]
@@ -3021,9 +2907,6 @@ type = "missing_deps"
     [[Issues."5.5.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.5.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.5.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -3092,9 +2975,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.6.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.6.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.6.0".weak_deps]]
@@ -3161,9 +3041,6 @@ type = "missing_deps"
     [[Issues."5.7.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.7.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.7.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
@@ -3232,9 +3109,6 @@ type = "missing_deps"
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
     [[Issues."5.8.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
-    [[Issues."5.8.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
     [[Issues."5.8.0".weak_deps]]
@@ -3301,9 +3175,6 @@ type = "missing_deps"
     [[Issues."5.9.0".weak_deps]]
     name = "Ginkgo"
     uuid = "4c8bd3c9-ead9-4b5e-a625-08f1338ba0ec"
-    [[Issues."5.9.0".weak_deps]]
-    name = "HSL"
-    uuid = "34c5aeac-e683-54a6-a0e9-6e0fdc586c50"
     [[Issues."5.9.0".weak_deps]]
     name = "JLArrays"
     uuid = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"

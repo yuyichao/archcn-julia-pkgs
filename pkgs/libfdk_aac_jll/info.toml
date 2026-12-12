@@ -1,10 +1,4 @@
 
-[[Issues."3.0.0+0"]]
-type = "jll_changes"
-
-    [Issues."3.0.0+0".add]
-    library = ["libfdk_xhe"]
-
 [JLL.products]
 library = ["libfdk", "libfdk_xhe"]
 [Pkg]

@@ -1,10 +1,10 @@
 
-[[Issues."0.15.15"]]
+[[Issues."0.15.16"]]
 dependency = ["FreeType2_jll [d7e528f0-a631-5988-bf34-fe36492bcfd7]", "Makie [ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a]"]
 dependent = []
 latest = "0.15.17"
 type = "not_on_latest"
-version = "0.15.15"
+version = "0.15.16"
 [Pkg]
 name = "CairoMakie"
 uuid = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
