@@ -22,7 +22,10 @@ const use_compress = :uncompressed_compat in fieldnames(Pkg.Registry.VersionInfo
 
 if use_compress
     registry_info(reg, pkgentry) = Pkg.Registry.registry_info(pkgentry)
-    pkginfo_compat(pkginfo) = Pkg.Registry.compat_info(pkginfo)
+    # Copy the compat since the registry caches the uncompressed version
+    # and `get_compat_info` modifies the returned value.
+    pkginfo_compat(pkginfo) = Dict(ver=>copy(compat) for (ver, compat)
+                                   in Pkg.Registry.compat_info(pkginfo))
     pkginfo_weak_compat(pkginfo) = Pkg.Registry.weak_compat_info(pkginfo)
 else
     registry_info(reg, pkgentry) = Pkg.Registry.registry_info(reg, pkgentry)
@@ -923,6 +926,8 @@ function scan(ctx::Context)
     end
     @info "Writing back info"
     changed = write_back_info(ctx)
+    @info "Checking incompatibilities of the latest versions"
+    changed |= write_latest_incompat(ctx)
     return messages, changed
 end
 
@@ -1582,3 +1587,5 @@ function show_pkg_info(io::IO, ctx::Context, uuid)
     println(io, "$(pkgentry.name) [$uuid]")
     return
 end
+
+include("latest_incompat.jl")
