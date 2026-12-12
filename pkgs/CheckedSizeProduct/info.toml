@@ -1,0 +1,6 @@
+[Pkg]
+name = "CheckedSizeProduct"
+uuid = "1b2cc9da-92e3-4b71-9788-30fc110eefda"
+
+[Status]
+version = "1.0.1"

@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libtreesitter_gcn"]
+[Pkg]
+name = "tree_sitter_gcn_jll"
+uuid = "8b5cbfcf-8811-596e-8e87-0e51e05ee4b2"
+
+[Status]
+version = "0.1.0+0"

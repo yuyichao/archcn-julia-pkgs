@@ -1,0 +1,6 @@
+[Pkg]
+name = "HelpPlots"
+uuid = "5880b2e8-ad0a-48c9-bacd-30dc9c1357e0"
+
+[Status]
+version = "1.1.1"

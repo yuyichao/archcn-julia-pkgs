@@ -19,10 +19,11 @@ type = "jll_changes"
 
 [JLL.products]
 executable = ["spirv2clc"]
+library = ["libspirv2clc"]
 [Pkg]
 is_jll = true
 name = "spirv2clc_jll"
 uuid = "f0274c0c-8c8a-59f1-85b7-f7d60330c5fb"
 
 [Status]
-version = "0.2.5+0"
+version = "0.2.8+0"

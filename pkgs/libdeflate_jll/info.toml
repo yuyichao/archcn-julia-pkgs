@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libdeflate"]
+[Pkg]
+name = "libdeflate_jll"
+uuid = "46979653-d7f6-5232-b59e-dd310c4598de"
+
+[Status]
+version = "1.27.0+0"

@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libhsl", "libhsl_subset", "libhsl_subset_64"]
+[Pkg]
+name = "HSL_jll"
+uuid = "017b0a0e-03f4-516a-9b91-836bbd1904dd"
+
+[Status]
+version = "4.0.8+0"

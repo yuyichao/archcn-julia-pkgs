@@ -12,7 +12,7 @@ type = "jll_changes"
     executable = ["fc_genconf"]
 
 [JLL.products]
-executable = ["fc_cache", "fc_cat", "fc_conflist", "fc_list", "fc_match", "fc_pattern", "fc_query", "fc_scan", "fc_validate"]
+executable = ["fc_cache", "fc_cat", "fc_conflist", "fc_genconf", "fc_list", "fc_match", "fc_pattern", "fc_query", "fc_scan", "fc_validate"]
 file = ["fonts_conf"]
 library = ["libfontconfig"]
 [Pkg]
@@ -21,4 +21,4 @@ name = "Fontconfig_jll"
 uuid = "a3f928ae-7b40-5064-980b-68af3947d34b"
 
 [Status]
-version = "2.17.1+0"
+version = "2.18.4+0"

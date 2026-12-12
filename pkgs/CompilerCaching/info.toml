@@ -1,0 +1,6 @@
+[Pkg]
+name = "CompilerCaching"
+uuid = "9db33cc3-5358-4881-8759-fa4194144afd"
+
+[Status]
+version = "0.6.1"

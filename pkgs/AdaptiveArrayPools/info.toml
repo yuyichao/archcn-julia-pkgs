@@ -1,0 +1,6 @@
+[Pkg]
+name = "AdaptiveArrayPools"
+uuid = "4f381ef7-9af0-4cbe-99d4-cf36d7b0f233"
+
+[Status]
+version = "0.3.12"

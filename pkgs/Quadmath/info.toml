@@ -1,0 +1,6 @@
+[Pkg]
+name = "Quadmath"
+uuid = "be4d8f0f-7fa4-5f49-b795-2f01399ab2dd"
+
+[Status]
+version = "1.1.0"

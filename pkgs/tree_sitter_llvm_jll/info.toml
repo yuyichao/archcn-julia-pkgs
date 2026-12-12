@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libtreesitter_llvm"]
+[Pkg]
+name = "tree_sitter_llvm_jll"
+uuid = "44208993-ee63-5069-9443-8e43b04a9b30"
+
+[Status]
+version = "1.1.0+0"

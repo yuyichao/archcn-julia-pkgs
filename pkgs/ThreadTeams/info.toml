@@ -1,0 +1,6 @@
+[Pkg]
+name = "ThreadTeams"
+uuid = "100744f9-5cbb-42a9-938e-f15a20f71997"
+
+[Status]
+version = "2.0.0"

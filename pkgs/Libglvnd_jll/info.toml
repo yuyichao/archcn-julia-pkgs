@@ -7,4 +7,4 @@ name = "Libglvnd_jll"
 uuid = "7e76a0d4-f3c7-5321-8279-8d96eeed0f29"
 
 [Status]
-version = "1.7.1+1"
+version = "1.7.2+0"

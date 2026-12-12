@@ -160,11 +160,11 @@ type = "jll_changes"
     executable = ["llc"]
 
 [JLL.products]
-executable = ["llc"]
+library = ["libspirv"]
 [Pkg]
 is_jll = true
 name = "SPIRV_LLVM_Backend_jll"
 uuid = "4376b9bf-cff8-51b6-bb48-39421dff0d0c"
 
 [Status]
-version = "22.1.8+1"
+version = "23.1.4+7"

@@ -1,0 +1,10 @@
+
+[JLL.products]
+executable = ["mpiexec"]
+library = ["libmpi"]
+[Pkg]
+name = "MPIABI_jll"
+uuid = "b5ada748-db0f-5fc0-8972-9331c762740c"
+
+[Status]
+version = "1.0.1+0"

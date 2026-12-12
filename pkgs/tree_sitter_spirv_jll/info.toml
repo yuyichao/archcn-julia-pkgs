@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libtreesitter_spirv"]
+[Pkg]
+name = "tree_sitter_spirv_jll"
+uuid = "f0e86581-c468-54df-a4de-3266e11a3c86"
+
+[Status]
+version = "0.1.0+0"

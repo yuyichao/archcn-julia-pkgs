@@ -1,0 +1,6 @@
+[Pkg]
+name = "LightBoundsErrors"
+uuid = "e21c612c-4641-4669-b9c3-3f4360ced9da"
+
+[Status]
+version = "1.1.0"

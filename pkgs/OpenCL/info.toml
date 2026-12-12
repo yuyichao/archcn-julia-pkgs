@@ -11,4 +11,4 @@ required = true
 uuid = "08131aa3-fb12-5dee-8b74-c09406e224a2"
 
 [Status]
-version = "0.10.10"
+version = "1.0.0"

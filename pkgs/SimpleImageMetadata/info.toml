@@ -1,0 +1,6 @@
+[Pkg]
+name = "SimpleImageMetadata"
+uuid = "67d14529-f57e-4d48-b504-d486213b7963"
+
+[Status]
+version = "0.1.0"

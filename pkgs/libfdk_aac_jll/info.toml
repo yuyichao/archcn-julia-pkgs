@@ -6,11 +6,11 @@ type = "jll_changes"
     library = ["libfdk_xhe"]
 
 [JLL.products]
-library = ["libfdk"]
+library = ["libfdk", "libfdk_xhe"]
 [Pkg]
 is_jll = true
 name = "libfdk_aac_jll"
 uuid = "f638f0a6-7fb0-5443-88ba-1cc74229b280"
 
 [Status]
-version = "2.0.4+0"
+version = "3.0.0+0"

@@ -42,4 +42,4 @@ name = "HYPRE_jll"
 uuid = "0a602bbd-b08b-5d75-8d32-0de6eef44785"
 
 [Status]
-version = "3.0.0+0"
+version = "3.2.100+0"

@@ -1,0 +1,9 @@
+
+[JLL.products]
+library = ["libmpif"]
+[Pkg]
+name = "mpif_jll"
+uuid = "9aeb927a-4695-514f-a259-621a69f20ec0"
+
+[Status]
+version = "1.0.1+0"

@@ -1,0 +1,10 @@
+
+[JLL.products]
+executable = ["mpg123", "mpg123_id3dump", "mpg123_strip", "out123"]
+library = ["libmpg123", "libout123"]
+[Pkg]
+name = "mpg123_jll"
+uuid = "3205ef68-7822-558b-ad0d-1b4740f12437"
+
+[Status]
+version = "1.34.0"
