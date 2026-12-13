@@ -67,11 +67,6 @@ pkg = "BlossomV"
 version = ">= 0.4"
 remove = ["BinDeps"]
 
-[[Overrides.RemoveDeps]]
-pkg = "StridedViews"
-version = ">= 0.2.0"
-remove = ["CUDA"]
-
 [[Overrides.DepsVersion]]
 pkg = "QuantumOptics"
 version = ">= 1.0"
@@ -95,12 +90,6 @@ pkg = "ODE"
 version = ">= 2.15.0"
 dep = "Polynomials"
 depversion = ">= 1.2"
-
-[[Overrides.DepsVersion]]
-pkg = "IntervalRootFinding"
-version = ">= 0.5.11"
-dep = "Polynomials"
-depversion = ">= 0.5"
 
 [[Overrides.DepsVersion]]
 pkg = "Bloqade"
@@ -145,28 +134,10 @@ dep = "Arpack_jll"
 depversion = "3.5"
 
 [[Overrides.DepsVersion]]
-pkg = "Clang"
-version = "0.19"
-dep = "Clang_jll"
-depversion = "16, 17, 18, 19, 20, 21"
-
-[[Overrides.DepsVersion]]
-pkg = "Cbc_jll"
-version = "200.1000"
-dep = "Clp_jll"
-depversion = "100.1700"
-
-[[Overrides.DepsVersion]]
 pkg = "Cgl_jll"
 version = "0.6000"
 dep = "Clp_jll"
 depversion = "100.1700"
-
-[[Overrides.DepsVersion]]
-pkg = "Clp_jll"
-version = "100.1700"
-dep = "METIS_jll"
-depversion = "5.1.2"
 
 [[Overrides.DepsVersion]]
 pkg = "Librsvg_jll"
