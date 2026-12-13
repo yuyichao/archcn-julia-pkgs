@@ -1,6 +1,6 @@
 
 [[Issues."200.1000.1300+0"]]
-dependency = []
+dependency = ["Clp_jll [06985876-5285-5a41-9fcb-8948a742cc53]"]
 dependent = ["Cbc [9961bab8-2fa3-5c5a-9d89-47fab24efd76]"]
 latest = "200.1000.1301+0"
 type = "not_on_latest"
