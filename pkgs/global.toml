@@ -140,6 +140,12 @@ dep = "Clp_jll"
 depversion = "100.1700"
 
 [[Overrides.DepsVersion]]
+pkg = "Clp_jll"
+version = "100.1700"
+dep = "METIS_jll"
+depversion = "5.1.2"
+
+[[Overrides.DepsVersion]]
 pkg = "Librsvg_jll"
 version = "2.58"
 dep = "XML2_jll"
