@@ -2,6 +2,7 @@
 [JLL.products]
 library = ["libsleef", "libsleefdft", "libsleefgnuabi", "libsleefquad", "libsleefscalar"]
 [Pkg]
+is_jll = true
 name = "SLEEF_jll"
 uuid = "63e82ce6-3d80-5af4-a84c-484b71ab98bb"
 

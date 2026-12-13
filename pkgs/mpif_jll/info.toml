@@ -2,6 +2,7 @@
 [JLL.products]
 library = ["libmpif"]
 [Pkg]
+is_jll = true
 name = "mpif_jll"
 uuid = "9aeb927a-4695-514f-a259-621a69f20ec0"
 

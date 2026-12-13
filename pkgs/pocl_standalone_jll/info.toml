@@ -3,6 +3,7 @@
 executable = ["poclcc"]
 library = ["libpocl"]
 [Pkg]
+is_jll = true
 name = "pocl_standalone_jll"
 uuid = "54f56a70-6062-5590-a942-1226658f6c83"
 

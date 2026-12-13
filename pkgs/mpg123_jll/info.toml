@@ -3,6 +3,7 @@
 executable = ["mpg123", "mpg123_id3dump", "mpg123_strip", "out123"]
 library = ["libmpg123", "libout123"]
 [Pkg]
+is_jll = true
 name = "mpg123_jll"
 uuid = "3205ef68-7822-558b-ad0d-1b4740f12437"
 

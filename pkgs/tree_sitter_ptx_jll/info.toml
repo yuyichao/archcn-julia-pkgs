@@ -2,6 +2,7 @@
 [JLL.products]
 library = ["libtreesitter_ptx"]
 [Pkg]
+is_jll = true
 name = "tree_sitter_ptx_jll"
 uuid = "71e3f6e6-c059-5e7c-a2f2-d560fdad7ce5"
 

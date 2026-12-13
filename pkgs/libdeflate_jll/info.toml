@@ -2,6 +2,7 @@
 [JLL.products]
 library = ["libdeflate"]
 [Pkg]
+is_jll = true
 name = "libdeflate_jll"
 uuid = "46979653-d7f6-5232-b59e-dd310c4598de"
 

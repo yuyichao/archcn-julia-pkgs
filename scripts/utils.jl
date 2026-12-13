@@ -1119,6 +1119,9 @@ end
 
 function write_additional_extra_info(ctx::Context, arch_info, pkgdir,
                                      extra_info::JLLPkgInfo)
+    # The package may not have been recorded as a JLL yet
+    # if the arch package was created before the info was written.
+    arch_info["Pkg"]["is_jll"] = true
     products = get!(Dict{String,Vector{String}},
                     get!(Dict{String,Any}, arch_info, "JLL"), "products")
     for key in ("library", "executable", "file")
