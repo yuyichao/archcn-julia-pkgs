@@ -767,10 +767,6 @@ version = "0.32.0+0"
     uuid = "18a262bb-aa17-5467-a713-aee519bc75cb"
     version = "3.5.5+0"
 
-    [[OpenJPH_jll.missing_deps]]
-    name = "JLLWrappers"
-    uuid = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
-
 [Optim]
 latest = "2.3.2"
 uuid = "429524aa-4258-5aef-a3af-852621145aeb"
