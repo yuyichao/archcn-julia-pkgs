@@ -1,6 +1,49 @@
+
+[[Issues."0.12.1"]]
+type = "missing_deps"
+
+    [[Issues."0.12.1".weak_deps]]
+    name = "AMDGPU"
+    uuid = "21141c5a-9bdb-4563-92ae-f87d6854732e"
+    [[Issues."0.12.1".weak_deps]]
+    name = "AppleAccelerate"
+    uuid = "13e28ba4-7ad8-5781-acae-3021b1ed3924"
+    [[Issues."0.12.1".weak_deps]]
+    name = "CUDACore"
+    uuid = "bd0ed864-bdfe-4181-a5ed-ce625a5fdea2"
+    [[Issues."0.12.1".weak_deps]]
+    name = "CUDSS"
+    uuid = "45b445bb-4962-46a0-9369-b4df9d0f772e"
+    [[Issues."0.12.1".weak_deps]]
+    name = "KrylovPreconditioners"
+    uuid = "45d422c2-293f-44ce-8315-2cb988662dec"
+    [[Issues."0.12.1".weak_deps]]
+    name = "Metal"
+    uuid = "dde4c033-4e86-420c-a63e-0dd931031962"
+    [[Issues."0.12.1".weak_deps]]
+    name = "Metis"
+    uuid = "2679e427-3c69-5b7f-982b-ece356f1e94b"
+    [[Issues."0.12.1".weak_deps]]
+    name = "Pardiso"
+    uuid = "46dd5b70-b6fb-5a00-ae2d-e8fea33afaf2"
+    [[Issues."0.12.1".weak_deps]]
+    name = "SparseDirectSolver"
+    uuid = "dc8e0fd9-41f1-440b-9624-22817132f700"
+    [[Issues."0.12.1".weak_deps]]
+    name = "cuBLAS"
+    uuid = "182d3088-87b7-4494-8cad-fc6afaa545bc"
+    [[Issues."0.12.1".weak_deps]]
+    name = "cuSOLVER"
+    uuid = "887afef0-6a32-4de5-add4-7827692ba8fc"
+    [[Issues."0.12.1".weak_deps]]
+    name = "cuSPARSE"
+    uuid = "b26da814-b3bc-49ef-b0ee-c816305aa060"
+    [[Issues."0.12.1".weak_deps]]
+    name = "oneAPI"
+    uuid = "8f75cd03-7ff8-4ecb-9b8f-daf728133b1b"
 [Pkg]
 name = "MadCore"
 uuid = "a65213e2-99b2-4dc2-8349-7a266ca2b67f"
 
 [Status]
-version = "0.12.0"
+version = "0.12.1"
