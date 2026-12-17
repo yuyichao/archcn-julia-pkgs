@@ -21,6 +21,21 @@ version = "0.51.4"
     uuid = "0b43b601-686d-58a3-8a1c-6623616c7cd4"
     version = "0.10.12"
 
+[Arrow]
+latest = "3.0.0"
+uuid = "69666777-d1a9-59fb-9406-91d4454c9d45"
+version = "2.8.1"
+
+    [[Arrow.missing_deps]]
+    name = "DataDecimals"
+    uuid = "3e2245cb-6932-498d-a7cf-39d39de8bde3"
+    [[Arrow.missing_deps]]
+    name = "DataStrings"
+    uuid = "48204bd6-5611-42ea-b167-fc1d713f9be2"
+    [[Arrow.missing_deps]]
+    name = "Durations"
+    uuid = "41ac09f5-0a95-4810-aa18-c88bf48ee130"
+
 [BoundaryValueDiffEqAscher]
 latest = "1.18.3"
 uuid = "7227322d-7511-4e07-9247-ad6ff830280e"
@@ -102,11 +117,6 @@ version = "0.5.0"
     uuid = "b835a17e-a41a-41e7-81f0-2f016b05efe0"
     version = "0.1.6"
     [[CEnum.dependents]]
-    compat = "0.4 - 0.5"
-    name = "LMDB"
-    uuid = "11f193de-5e89-5f17-923a-7d207d56daf9"
-    version = "3.0.1"
-    [[CEnum.dependents]]
     compat = "0.2 - 0.5"
     name = "PNGFiles"
     uuid = "f57f5aa1-a3ce-4bc8-8ab9-96f992907883"
@@ -115,7 +125,7 @@ version = "0.5.0"
     compat = "0.5"
     name = "Sundials"
     uuid = "c3572dad-4567-51f8-b174-8c6c989267f4"
-    version = "6.8.1"
+    version = "6.8.2"
     [[CEnum.dependents]]
     compat = "0.4 - 0.5"
     name = "WebP"
@@ -213,12 +223,12 @@ version = "0.9.5"
     compat = "0.9.5 - 0.9"
     name = "JumpProcesses"
     uuid = "ccbc3e58-028d-4f4c-8cd5-9ae44345cda5"
-    version = "10.2.0"
+    version = "10.2.1"
     [[DocStringExtensions.dependents]]
     compat = "0.9.3 - 0.9"
     name = "LinearSolve"
     uuid = "7ed4a6bd-45f5-4d41-b270-4a48e9bafcae"
-    version = "5.19.1"
+    version = "5.20.0"
     [[DocStringExtensions.dependents]]
     compat = "0.9"
     name = "ModelingToolkit"
@@ -244,11 +254,6 @@ version = "0.9.5"
     name = "OptimizationBase"
     uuid = "bca83a33-5cc9-4baa-983d-23429ab6bcbb"
     version = "5.10.3"
-    [[DocStringExtensions.dependents]]
-    compat = "0.9.5 - 0.9"
-    name = "OrdinaryDiffEq"
-    uuid = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
-    version = "7.8.1"
     [[DocStringExtensions.dependents]]
     compat = "0.9"
     name = "OrdinaryDiffEqCore"
@@ -283,7 +288,7 @@ version = "0.9.5"
     compat = "0.9.5 - 0.9"
     name = "SciMLBase"
     uuid = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
-    version = "3.59.0"
+    version = "3.59.1"
     [[DocStringExtensions.dependents]]
     compat = "0.9"
     name = "SparseConnectivityTracer"
@@ -295,15 +300,10 @@ version = "0.9.5"
     uuid = "64909d44-ed92-46a8-bbd9-f047dfbdc84b"
     version = "1.11.1"
     [[DocStringExtensions.dependents]]
-    compat = "0.8 - 0.9"
-    name = "SymbolicUtils"
-    uuid = "d1185830-fcd6-423d-90d6-eec64667417b"
-    version = "4.56.4"
-    [[DocStringExtensions.dependents]]
     compat = "0.9"
     name = "Symbolics"
     uuid = "0c5d862f-8b57-4792-8d23-62f2024744c7"
-    version = "7.53.0"
+    version = "7.53.1"
 
 [DynamicPolynomials]
 latest = "0.7.1"
@@ -314,12 +314,12 @@ version = "0.6.8"
     compat = "0.6.4 - 0.6"
     name = "SymbolicUtils"
     uuid = "d1185830-fcd6-423d-90d6-eec64667417b"
-    version = "4.56.4"
+    version = "4.57.0"
     [[DynamicPolynomials.dependents]]
     compat = "0.5 - 0.6"
     name = "Symbolics"
     uuid = "0c5d862f-8b57-4792-8d23-62f2024744c7"
-    version = "7.53.0"
+    version = "7.53.1"
 
 [EarCut_jll]
 latest = "3.2.3+0"
@@ -331,17 +331,6 @@ version = "2.2.4+0"
     name = "GeometryBasics"
     uuid = "5c1252a2-5f33-56bf-86c9-59e7332b4326"
     version = "0.5.13"
-
-[Enzyme_jll]
-latest = "0.0.315+0"
-uuid = "7cc45869-7501-5eee-bdea-0790c847d4ef"
-version = "0.0.314+0"
-
-    [[Enzyme_jll.dependents]]
-    compat = "0.0.314"
-    name = "Enzyme"
-    uuid = "7da242da-08ed-463a-9acd-ee780be4f1d9"
-    version = "0.13.222"
 
 [ExponentialUtilities]
 latest = "1.38.2"
@@ -398,17 +387,6 @@ version = "0.3.19"
     name = "Loraine"
     uuid = "df0521af-66a0-42b3-822e-f30debbfe642"
     version = "0.2.8"
-
-[GenericSchur]
-latest = "0.6.0"
-uuid = "c145ed77-6b09-5dd9-b285-bf645a82121e"
-version = "0.5.9"
-
-    [[GenericSchur.dependents]]
-    compat = "0.5"
-    name = "MonteCarloMeasurements"
-    uuid = "0987c9cc-fe09-11e8-30f0-b96dd679fdca"
-    version = "1.5.3"
 
 [GettextRuntime_jll]
 latest = "1.0.0+0"
@@ -477,7 +455,7 @@ version = "0.15.2"
     version = "0.2.2"
 
 [JumpProcesses]
-latest = "10.2.0"
+latest = "10.2.1"
 uuid = "ccbc3e58-028d-4f4c-8cd5-9ae44345cda5"
 version = "9.29.0"
 
@@ -496,7 +474,7 @@ version = "0.16.18"
     compat = "0.16.9 - 0.16"
     name = "Plots"
     uuid = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
-    version = "1.41.10"
+    version = "1.41.11"
     [[Latexify.dependents]]
     compat = "0.16"
     name = "QuantumCumulants"
@@ -549,7 +527,7 @@ version = "0.1.14"
     uuid = "a3311ec8-5e00-46d5-b541-4f83e724a433"
 
 [LinearSolve]
-latest = "5.19.1"
+latest = "5.20.0"
 uuid = "7ed4a6bd-45f5-4d41-b270-4a48e9bafcae"
 version = "3.87.0"
 
@@ -652,12 +630,12 @@ version = "0.5.20"
     compat = "0.5.12 - 0.5"
     name = "SymbolicUtils"
     uuid = "d1185830-fcd6-423d-90d6-eec64667417b"
-    version = "4.56.4"
+    version = "4.57.0"
     [[MultivariatePolynomials.dependents]]
     compat = "0.5.12 - 0.5"
     name = "Symbolics"
     uuid = "0c5d862f-8b57-4792-8d23-62f2024744c7"
-    version = "7.53.0"
+    version = "7.53.1"
 
 [NLPModels]
 latest = "0.22.0"
@@ -692,7 +670,7 @@ version = "4.5.1"
     version = "0.1.9"
 
 [NearestNeighbors]
-latest = "1.0.0"
+latest = "1.1.0"
 uuid = "b8a86587-4115-5ab1-83bc-aa920d37bbce"
 version = "0.4.29"
 
@@ -701,11 +679,6 @@ version = "0.4.29"
     name = "BloqadeLattices"
     uuid = "bd27d05e-4ce1-5e79-84dd-c5d7d508bbe4"
     version = "0.2.3"
-    [[NearestNeighbors.dependents]]
-    compat = "0.4"
-    name = "Clustering"
-    uuid = "aaaa29a8-35af-508c-8bc3-b662a17a0fe5"
-    version = "0.15.8"
 
 [Nemo]
 latest = "0.58.0"
@@ -732,7 +705,7 @@ version = "0.5.1"
     compat = "0.4 - 0.5"
     name = "Enzyme"
     uuid = "7da242da-08ed-463a-9acd-ee780be4f1d9"
-    version = "0.13.222"
+    version = "0.13.224"
 
 [OpenJPH_jll]
 latest = "0.33.0+0"
@@ -800,15 +773,10 @@ version = "1.8.2"
     version = "0.10.5"
 
 [OrdinaryDiffEq]
-latest = "7.8.1"
+latest = "7.8.2"
 uuid = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
 version = "6.111.0"
 
-    [[OrdinaryDiffEq.dependencies]]
-    compat = "0.9.5 - 0.9"
-    name = "DocStringExtensions"
-    uuid = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
-    version = "0.10.2"
     [[OrdinaryDiffEq.dependencies]]
     compat = "4.15.1 - 4"
     name = "OrdinaryDiffEqCore"
@@ -873,7 +841,7 @@ version = "3.33.1"
     compat = "4.15.1 - 4"
     name = "OrdinaryDiffEq"
     uuid = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
-    version = "7.8.1"
+    version = "7.8.2"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4"
     name = "OrdinaryDiffEqAdamsBashforthMoulton"
@@ -898,7 +866,7 @@ version = "3.33.1"
     compat = "4.10.0 - 4"
     name = "OrdinaryDiffEqExplicitRK"
     uuid = "9286f039-9fbf-40e8-bf65-aa933bdc4db0"
-    version = "2.3.0"
+    version = "2.3.1"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4"
     name = "OrdinaryDiffEqExponentialRK"
@@ -948,12 +916,12 @@ version = "3.33.1"
     compat = "4.11.0 - 4"
     name = "OrdinaryDiffEqLowStorageRK"
     uuid = "b0944070-b475-4768-8dec-fb6eb410534d"
-    version = "3.4.0"
+    version = "3.4.1"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4.13.0 - 4"
     name = "OrdinaryDiffEqNonlinearSolve"
     uuid = "127b3ac7-2247-4354-8eb6-78cf4e7c58e8"
-    version = "2.11.0"
+    version = "2.12.0"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4.21.0 - 4"
     name = "OrdinaryDiffEqNordsieck"
@@ -988,7 +956,7 @@ version = "3.33.1"
     compat = "4.15.1 - 4"
     name = "OrdinaryDiffEqSDIRK"
     uuid = "2d112036-d095-4a1e-ab9a-08536f3ecdbf"
-    version = "2.9.10"
+    version = "2.9.11"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4.11.0 - 4"
     name = "OrdinaryDiffEqSSPRK"
@@ -1018,7 +986,7 @@ version = "3.33.1"
     compat = "4.11.0 - 4"
     name = "OrdinaryDiffEqVerner"
     uuid = "79d7bb75-1356-48c1-b8c0-6832512096c2"
-    version = "2.4.2"
+    version = "2.4.3"
     [[OrdinaryDiffEqCore.dependents]]
     compat = "4"
     name = "QuantumToolbox"
@@ -1106,10 +1074,10 @@ version = "2.9.0"
     compat = "3.15.0 - 3"
     name = "OrdinaryDiffEqNonlinearSolve"
     uuid = "127b3ac7-2247-4354-8eb6-78cf4e7c58e8"
-    version = "2.11.0"
+    version = "2.12.0"
 
 [OrdinaryDiffEqExplicitRK]
-latest = "2.3.0"
+latest = "2.3.1"
 uuid = "9286f039-9fbf-40e8-bf65-aa933bdc4db0"
 version = "1.12.0"
 
@@ -1219,7 +1187,7 @@ version = "1.13.0"
     version = "5.0.0"
 
 [OrdinaryDiffEqLowStorageRK]
-latest = "3.4.0"
+latest = "3.4.1"
 uuid = "b0944070-b475-4768-8dec-fb6eb410534d"
 version = "1.15.0"
 
@@ -1230,7 +1198,7 @@ version = "1.15.0"
     version = "5.0.0"
 
 [OrdinaryDiffEqNonlinearSolve]
-latest = "2.11.0"
+latest = "2.12.0"
 uuid = "127b3ac7-2247-4354-8eb6-78cf4e7c58e8"
 version = "1.28.0"
 
@@ -1316,7 +1284,7 @@ version = "1.31.1"
     uuid = "b4bd8bb3-f80f-41d2-9b21-73a655b304b9"
 
 [OrdinaryDiffEqSDIRK]
-latest = "2.9.10"
+latest = "2.9.11"
 uuid = "2d112036-d095-4a1e-ab9a-08536f3ecdbf"
 version = "1.14.0"
 
@@ -1382,7 +1350,7 @@ version = "1.12.0"
     version = "5.0.0"
 
 [OrdinaryDiffEqVerner]
-latest = "2.4.2"
+latest = "2.4.3"
 uuid = "79d7bb75-1356-48c1-b8c0-6832512096c2"
 version = "1.14.0"
 
@@ -1465,7 +1433,7 @@ version = "2025.4.0+0"
     version = "1.0.0"
 
 [SciMLBase]
-latest = "3.59.0"
+latest = "3.59.1"
 uuid = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
 version = "2.155.2"
 
@@ -1629,19 +1597,8 @@ version = "1.1.0"
     uuid = "bbf590c4-e513-4bbe-9b18-05decba2e5d8"
     version = "5.0.0"
 
-[StringViews]
-latest = "2.0.1"
-uuid = "354b36f9-a18e-4713-926e-db85100087ba"
-version = "1.3.7"
-
-    [[StringViews.dependents]]
-    compat = "1"
-    name = "Arrow"
-    uuid = "69666777-d1a9-59fb-9406-91d4454c9d45"
-    version = "2.8.1"
-
 [Sundials]
-latest = "6.8.1"
+latest = "6.8.2"
 uuid = "c3572dad-4567-51f8-b174-8c6c989267f4"
 version = "6.3.0"
 
@@ -1651,16 +1608,30 @@ version = "6.3.0"
     uuid = "fa961155-64e5-5f13-b03f-caf6b980ea82"
     version = "1.0.0"
 
-[SymEngine_jll]
-latest = "0.15.0+0"
-uuid = "3428059b-622b-5399-b16f-d347a77089a4"
-version = "0.12.0+0"
+[Symbolics]
+latest = "7.53.1"
+uuid = "0c5d862f-8b57-4792-8d23-62f2024744c7"
+version = "7.53.0"
 
-    [[SymEngine_jll.dependents]]
-    compat = "0.9 - 0.12"
-    name = "SymEngine"
-    uuid = "123dc426-2d89-5057-bbad-38513e3affd8"
-    version = "0.13.2"
+    [[Symbolics.dependencies]]
+    compat = "0.9"
+    name = "DocStringExtensions"
+    uuid = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
+    version = "0.10.2"
+    [[Symbolics.dependencies]]
+    compat = "0.5 - 0.6"
+    name = "DynamicPolynomials"
+    uuid = "7c1d4256-1411-5781-91ec-d7bc3513ac07"
+    version = "0.7.1"
+    [[Symbolics.dependencies]]
+    compat = "0.5.12 - 0.5"
+    name = "MultivariatePolynomials"
+    uuid = "102ac46a-7ee4-5c85-9060-abc95bfdeaa3"
+    version = "0.6.6"
+
+    [[Symbolics.missing_deps]]
+    name = "MatchMaker"
+    uuid = "a3da1e36-6513-4d47-b86d-5347c7de0145"
 
 [TimerOutputs]
 latest = "1.2.3"

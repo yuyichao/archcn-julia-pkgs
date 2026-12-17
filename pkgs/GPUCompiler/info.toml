@@ -1,23 +1,23 @@
 
-[[Issues."2.29.0"]]
+[[Issues."2.29.1"]]
 type = "missing_deps"
 
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "AMDGPU_LLVM_Backend_jll"
     uuid = "cc5c0156-bd05-5a77-8a68-bb0aafb29019"
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "Cthulhu"
     uuid = "f68482b8-f384-11e8-15f7-abe071a5a75f"
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "LLVMDowngrader_jll"
     uuid = "f52de702-fb25-5922-94ba-81dd59b07444"
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "NVPTX_LLVM_Backend_jll"
     uuid = "ef6e0fe3-e6ef-59c0-bde6-4989574699e0"
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "NVVM"
     uuid = "423072a2-8eda-41a8-b560-ab106c23935b"
-    [[Issues."2.29.0".weak_deps]]
+    [[Issues."2.29.1".weak_deps]]
     name = "SPIRV_LLVM_Translator_jll"
     uuid = "4a5d46fc-d8cf-5151-a261-86b458210efb"
 [Pkg]
@@ -25,4 +25,4 @@ name = "GPUCompiler"
 uuid = "61eb1bfa-7361-4325-ad38-22787b887f55"
 
 [Status]
-version = "2.29.0"
+version = "2.29.1"

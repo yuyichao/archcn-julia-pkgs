@@ -1,8 +1,8 @@
 
 [[Issues."0.4.29"]]
 dependency = []
-dependent = ["BloqadeLattices [bd27d05e-4ce1-5e79-84dd-c5d7d508bbe4]", "Clustering [aaaa29a8-35af-508c-8bc3-b662a17a0fe5]"]
-latest = "1.0.0"
+dependent = ["BloqadeLattices [bd27d05e-4ce1-5e79-84dd-c5d7d508bbe4]"]
+latest = "1.1.0"
 type = "not_on_latest"
 version = "0.4.29"
 [Pkg]

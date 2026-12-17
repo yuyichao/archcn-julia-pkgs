@@ -3,4 +3,4 @@ name = "SymEngine"
 uuid = "123dc426-2d89-5057-bbad-38513e3affd8"
 
 [Status]
-version = "0.13.2"
+version = "0.13.4"
